@@ -2,27 +2,120 @@
   "name": "Riddhi Sharma",
   "alt_text": "Riddhi Sharma, ML and full-stack developer",
   "greeting": "hello there, i'm",
-  "tagline": { "prefix": "i build ", "bold1": "ai systems", "middle": " and ", "bold2": "full-stack apps" },
+  "tagline": {
+    "prefix": "i build ",
+    "bold1": "ai systems",
+    "middle": " and ",
+    "bold2": "full-stack apps"
+  },
   "subline": "b.tech cse student / class of 2028",
   "about": [
-    ["interested in", "ai / ml engineer"],
-    ["school", "bmu, b.tech cse"],
-    ["cgpa", "8.85 / 10"],
-    ["focus", "ai, llms, full-stack"],
-    ["status", "open to internships"]
+    [
+      "interested in",
+      "ai / ml engineer"
+    ],
+    [
+      "school",
+      "bmu, b.tech cse"
+    ],
+    [
+      "cgpa",
+      "8.85 / 10"
+    ],
+    [
+      "focus",
+      "ai, llms, full-stack"
+    ],
+    [
+      "status",
+      "open to internships"
+    ]
   ],
   "links": [
-    { "type": "linkedin", "label": "linkedin", "url": "https://www.linkedin.com/in/riddhi-sharma-95b7a7324" },
-    { "type": "email", "label": "say hi", "url": "mailto:riddhisharmawave18@gmail.com" },
-    { "type": "github", "label": "repositories", "url": "https://github.com/riddhi-sharma10?tab=repositories" }
+    {
+      "type": "linkedin",
+      "label": "linkedin",
+      "url": "https://www.linkedin.com/in/riddhi-sharma-95b7a7324"
+    },
+    {
+      "type": "email",
+      "label": "say hi",
+      "url": "mailto:riddhisharmawave18@gmail.com"
+    },
+    {
+      "type": "github",
+      "label": "repositories",
+      "url": "https://github.com/riddhi-sharma10?tab=repositories"
+    },
+    {
+      "type": "leetcode",
+      "label": "leetcode",
+      "url": "https://leetcode.com/u/riddhisharmawave/"
+    }
   ],
   "projects": [
-    { "id": "diabetes", "title": "Type 1 Diabetes App for Kids", "description": "Android companion app for children and parents to track meals, glucose readings and daily missions.", "tags": ["kotlin", "android"], "url": null },
-    { "id": "aviation", "title": "Aviation Hazard Intelligence System", "description": "Reads aviation safety reports, finds and verifies hazard causes and maps them in a Knowledge Graph.", "tags": ["python", "llms", "graph"], "url": "https://github.com/riddhi-sharma10/Aviation-Hazard-Intelligence-System" },
-    { "id": "career", "title": "AI-Assisted Career Preparation Platform", "description": "AI-assisted platform for career preparation.", "tags": ["python", "ai"], "url": "https://github.com/riddhi-sharma10/AI-Assisted-Career-Preparation-Platform" },
-    { "id": "airquality", "title": "Air Quality Policy Impact, India", "description": "Separates the effect of emission restrictions from weather and fires using CPCB, NASA fire and ERA5 data.", "tags": ["python", "jupyter"], "url": "https://github.com/riddhi-sharma10/air-quality-policy-impact-india" },
-    { "id": "cardioscan", "title": "CardioScan", "description": "Heart disease risk prediction with dashboards and stored history. 88% accuracy, 0.94 AUC.", "tags": ["flask", "streamlit", "scikit-learn"], "url": "https://github.com/riddhi-sharma10/heart-disease-prediction" },
-    { "id": "portalx", "title": "PortalX", "description": "Placement cell management system with statistics and ATS resume scoring.", "tags": ["javascript", "mysql"], "url": "https://github.com/riddhi-sharma10/Team_08_PortalX_Riddhi_Sharma" }
+    {
+      "id": "diabetes",
+      "title": "Type 1 Diabetes App for Kids",
+      "description": "Android companion app for children and parents to track meals, glucose readings and daily missions.",
+      "tags": [
+        "kotlin",
+        "android"
+      ],
+      "url": null
+    },
+    {
+      "id": "aviation",
+      "title": "Aviation Hazard Intelligence System",
+      "description": "Reads aviation safety reports, finds and verifies hazard causes and maps them in a Knowledge Graph.",
+      "tags": [
+        "python",
+        "llms",
+        "graph"
+      ],
+      "url": "https://github.com/riddhi-sharma10/Aviation-Hazard-Intelligence-System"
+    },
+    {
+      "id": "career",
+      "title": "AI-Assisted Career Preparation Platform",
+      "description": "AI-assisted platform for career preparation.",
+      "tags": [
+        "python",
+        "ai"
+      ],
+      "url": "https://github.com/riddhi-sharma10/AI-Assisted-Career-Preparation-Platform"
+    },
+    {
+      "id": "airquality",
+      "title": "Air Quality Policy Impact, India",
+      "description": "Separates the effect of emission restrictions from weather and fires using CPCB, NASA fire and ERA5 data.",
+      "tags": [
+        "python",
+        "jupyter"
+      ],
+      "url": "https://github.com/riddhi-sharma10/air-quality-policy-impact-india"
+    },
+    {
+      "id": "cardioscan",
+      "title": "CardioScan",
+      "description": "Heart disease risk prediction with dashboards and stored history. 88% accuracy, 0.94 AUC.",
+      "tags": [
+        "flask",
+        "streamlit",
+        "scikit-learn"
+      ],
+      "url": "https://github.com/riddhi-sharma10/heart-disease-prediction"
+    },
+    {
+      "id": "portalx",
+      "title": "PortalX",
+      "description": "Placement cell management system with statistics and ATS resume scoring.",
+      "tags": [
+        "javascript",
+        "mysql"
+      ],
+      "url": "https://github.com/riddhi-sharma10/Team_08_PortalX_Riddhi_Sharma"
+    }
   ],
   "experience": {
     "title": "Backend Developer Intern",
@@ -36,18 +129,118 @@
     ]
   },
   "highlights": [
-    { "id": "hacksmart", "title": "HackSmart 2026", "description": "Finalist at the hackathon by Battery Smart and AWS, after clearing two selection rounds.", "tags": ["finalist", "aws"], "kind": "hackathon" },
-    { "id": "nss", "title": "NSS Club", "description": "Member of the National Service Scheme club, volunteering in community and campus initiatives.", "tags": ["volunteering"], "kind": "community" },
-    { "id": "sih", "title": "Smart India Hackathon 2026", "description": "Cleared the internal round at BML Munjal University. Worked on problem statement SIH26166.", "tags": ["internal round cleared", "sih26166"], "kind": "hackathon" }
+    {
+      "id": "hacksmart",
+      "title": "HackSmart 2026",
+      "description": "Finalist at the hackathon by Battery Smart and AWS, after clearing two selection rounds.",
+      "tags": [
+        "finalist",
+        "aws"
+      ],
+      "kind": "hackathon"
+    },
+    {
+      "id": "nss",
+      "title": "NSS Club",
+      "description": "Member of the National Service Scheme club, volunteering in community and campus initiatives.",
+      "tags": [
+        "volunteering"
+      ],
+      "kind": "community"
+    },
+    {
+      "id": "sih",
+      "title": "Smart India Hackathon 2026",
+      "description": "Cleared the internal round at BML Munjal University. Worked on problem statement SIH26166.",
+      "tags": [
+        "internal round cleared",
+        "sih26166"
+      ],
+      "kind": "hackathon"
+    }
   ],
   "stack": [
-    ["languages", ["Python", "Java", "Kotlin", "JavaScript", "SQL", "C"]],
-    ["ai / ml", ["AWS Bedrock", "LLMs", "Embeddings", "Knowledge Graphs", "scikit-learn", "Pandas", "NumPy"]],
-    ["frontend", ["HTML", "CSS", "JavaScript", "React", "Vite", "Streamlit"]],
-    ["backend", ["FastAPI", "Flask", "Node.js", "Express", "REST", "OAuth"]],
-    ["mobile", ["Kotlin", "Android", "Jetpack Compose"]],
-    ["data", ["PostgreSQL", "Neo4j", "MongoDB", "MySQL"]],
-    ["security", ["ACL", "mTLS", "PostgreSQL RLS", "Langfuse"]],
-    ["tools", ["Android Studio", "Docker", "Git", "GitLab", "GitHub", "Jupyter"]]
+    [
+      "languages",
+      [
+        "Python",
+        "Java",
+        "Kotlin",
+        "JavaScript",
+        "SQL",
+        "C"
+      ]
+    ],
+    [
+      "ai / ml",
+      [
+        "AWS Bedrock",
+        "LLMs",
+        "Embeddings",
+        "Knowledge Graphs",
+        "scikit-learn",
+        "Pandas",
+        "NumPy"
+      ]
+    ],
+    [
+      "frontend",
+      [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Vite",
+        "Streamlit"
+      ]
+    ],
+    [
+      "backend",
+      [
+        "FastAPI",
+        "Flask",
+        "Node.js",
+        "Express",
+        "REST",
+        "OAuth"
+      ]
+    ],
+    [
+      "mobile",
+      [
+        "Kotlin",
+        "Android",
+        "Jetpack Compose"
+      ]
+    ],
+    [
+      "data",
+      [
+        "PostgreSQL",
+        "Neo4j",
+        "MongoDB",
+        "MySQL"
+      ]
+    ],
+    [
+      "security",
+      [
+        "ACL",
+        "mTLS",
+        "PostgreSQL RLS",
+        "Langfuse"
+      ]
+    ],
+    [
+      "tools",
+      [
+        "Android Studio",
+        "Docker",
+        "Git",
+        "GitLab",
+        "GitHub",
+        "Jupyter"
+      ]
+    ]
   ]
 }

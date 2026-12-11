@@ -3,8 +3,7 @@
 .fg{fill:#e6edf3;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif} .mu{fill:#8b949e;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif} .mo{fill:#8b949e;font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace} .ac{fill:#8aa7d1;font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace} .fgm{fill:#e6edf3;font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
 .card{fill:#161b22;stroke:#30363d;stroke-width:1} .ln{stroke:#30363d;stroke-width:1}
 .ic{stroke:#8aa7d1;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.in{opacity:0;animation:r .7s 0s cubic-bezier(.2,.7,.2,1) forwards} @keyframes r{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.in{opacity:0;animation:r .7s cubic-bezier(.2,.7,.2,1) forwards} @keyframes r{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .dr{stroke:#8aa7d1;stroke-width:2;stroke-dasharray:120;stroke-dashoffset:120;animation:d 1.1s .5s ease forwards} @keyframes d{to{stroke-dashoffset:0}}
-.bl{animation:b 1.2s steps(1) infinite} @keyframes b{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}.dr{animation:none;stroke-dashoffset:0}.bl{animation:none}}
+@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}.dr{animation:none;stroke-dashoffset:0}}
 </style><g class="in"><rect class="card" x=".5" y=".5" width="409" height="131" rx="10"/><text class="fg" x="22" y="38" font-size="15" font-weight="600">NSS Club</text><text class="mo" x="388" y="38" font-size="10.5" text-anchor="end">community</text><text class="mu" x="22" y="62" font-size="12.5">Member of the National Service Scheme club, volunteering</text><text class="mu" x="22" y="79" font-size="12.5">in community and campus initiatives.</text><rect x="22" y="100" width="96" height="20" rx="10" fill="none" stroke="#8aa7d1" stroke-opacity=".7"/><text class="ac" x="70.0" y="114" font-size="10.5" text-anchor="middle">volunteering</text></g></svg>

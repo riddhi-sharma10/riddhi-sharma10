@@ -1,8 +1,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="Riddhi Sharma, ML and full-stack developer" src="assets/header-light.svg" width="100%"></picture>
 
-<a href="https://www.linkedin.com/in/riddhi-sharma-95b7a7324"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img alt="linkedin" src="assets/link-linkedin-light.svg" ></picture></a>&nbsp;
-<a href="mailto:riddhisharmawave18@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img alt="say hi" src="assets/link-email-light.svg" ></picture></a>&nbsp;
-<a href="https://github.com/riddhi-sharma10?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-github-dark.svg"><img alt="repositories" src="assets/link-github-light.svg" ></picture></a>
+<a href="https://www.linkedin.com/in/riddhi-sharma-95b7a7324"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-0-dark.svg"><img alt="linkedin" src="assets/link-0-light.svg" ></picture></a>&nbsp;
+<a href="mailto:riddhisharmawave18@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-1-dark.svg"><img alt="say hi" src="assets/link-1-light.svg" ></picture></a>&nbsp;
+<a href="https://github.com/riddhi-sharma10?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-2-dark.svg"><img alt="repositories" src="assets/link-2-light.svg" ></picture></a>&nbsp;
+<a href="https://leetcode.com/u/riddhisharmawave/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-3-dark.svg"><img alt="leetcode" src="assets/link-3-light.svg" ></picture></a>
 
 <br>
 

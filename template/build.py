@@ -67,6 +67,7 @@ class Builder:
         "linkedin": '<rect class="ic" x="0" y="0" width="16" height="16" rx="3"/><path class="ic" d="M4.5 7v5M4.5 4.5v.1M8 12V7m0 2.2c0-1.4 1-2.2 2.2-2.2s1.8.8 1.8 2.2V12"/>',
         "email": '<rect class="ic" x="0" y="2" width="16" height="12" rx="2"/><path class="ic" d="M1 4l7 5 7-5"/>',
         "github": '<circle class="ic" cx="8" cy="8" r="7"/><path class="ic" d="M5.5 14v-2.3c-1.8.5-2.3-.8-2.3-.8M10.5 14v-2.3c0-.8.1-1.3-.5-1.8 2-.2 3-1 3-2.8 0-.7-.3-1.3-.7-1.8.1-.6.1-1.3-.2-1.9 0 0-.8 0-1.9.8a6 6 0 00-3.4 0C5.7 3.4 4.9 3.4 4.9 3.4c-.3.6-.3 1.3-.2 1.9-.4.5-.7 1.1-.7 1.8 0 1.8 1 2.6 3 2.8-.4.4-.5.9-.5 1.5"/>',
+        "leetcode": '<path class="ic" d="M5.5 4L1.5 8l4 4M10.5 4l4 4-4 4M9 2.5l-2 11"/>',
         "website": '<circle class="ic" cx="8" cy="8" r="7"/><path class="ic" d="M1 8h14M8 1c2.2 2 2.2 12 0 14M8 1c-2.2 2-2.2 12 0 14"/>',
     }
 
